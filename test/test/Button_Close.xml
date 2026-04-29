@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<component size="46,49" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver"/>
+  <displayList>
+    <image id="n1_n65i" name="n1" xy="0,0" src="n65ig" fileName="x Copy.png"/>
+  </displayList>
+  <Button/>
+</component>

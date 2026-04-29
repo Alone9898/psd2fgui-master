@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<component size="1136,640">
+  <displayList>
+    <image id="n1_n65i" name="n1" xy="0,0" src="n65i0" fileName="BG-1.png"/>
+    <loader id="n2_n65i" name="icon" xy="0,0" size="342,190" url="ui://1t4k1u2un65i1" fileName="四个文字排版 _icon.png"/>
+    <image id="n3_n65i" name="n3" xy="0,120" src="n65i2" fileName="图层 147.png"/>
+    <text id="n4_n65i" name="n4" text="已登陆" xy="555,535" size="76,31" vAlign="middle" autoSize="none" font="AdobeHeitiStd-Regular" fontSize="24" color="#ffeec5"/>
+    <text id="n5_n65i" name="n5" text="5 区" xy="642,536" size="48,28" vAlign="middle" autoSize="none" font="AdobeHeitiStd-Regular" fontSize="24" color="#48e448"/>
+    <component id="n6_n65i" name="n6" src="n65i4" fileName="Button_Big.xml" xy="224,422">
+      <Button title="客服中心"/>
+    </component>
+    <component id="n7_n65i" name="n7" src="n65i4" fileName="Button_Big.xml" xy="514,422">
+      <Button title="恢复默认"/>
+    </component>
+    <component id="n8_n65i" name="n8" src="n65i6" fileName="Button_Big_1.xml" xy="222,516">
+      <Button title="退出到服务器选择"/>
+    </component>
+    <component id="n9_n65i" name="n9" src="n65i9" fileName="RadioButton_Small.xml" xy="753,333">
+      <Button title="高画质"/>
+    </component>
+    <component id="n10_n65i" name="n10" src="n65i9" fileName="RadioButton_Small.xml" xy="602,333">
+      <Button title="流畅"/>
+    </component>
+    <component id="n11_n65i" name="n11" src="n65i9" fileName="RadioButton_Small.xml" xy="448,333">
+      <Button title="标准"/>
+    </component>
+    <component id="n12_n65i" name="n12" src="n65ic" fileName="CheckButton.xml" xy="457,249">
+      <Button checked="true"/>
+    </component>
+    <component id="n13_n65i" name="n13" src="n65if" fileName="Com_Slider 拷贝.xml" xy="415,176"/>
+    <component id="n14_n65i" name="n14" src="n65if" fileName="Com_Slider 拷贝.xml" xy="415,99"/>
+    <text id="n15_n65i" name="n15" text="背景音乐" xy="227,109" size="110,34" vAlign="middle" autoSize="none" font="AdobeHeitiStd-Regular" fontSize="26" color="#ffeec5"/>
+    <text id="n16_n65i" name="n16" text="游戏音效" xy="227,186" size="110,34" vAlign="middle" autoSize="none" font="AdobeHeitiStd-Regular" fontSize="26" color="#ffeec5"/>
+    <text id="n17_n65i" name="n17" text="滚动信息显示" xy="226,263" size="162,34" vAlign="middle" autoSize="none" font="AdobeHeitiStd-Regular" fontSize="26" color="#ffeec5"/>
+    <text id="n18_n65i" name="n18" text="显示设置" xy="227,340" size="110,33" vAlign="middle" autoSize="none" font="AdobeHeitiStd-Regular" fontSize="26" color="#ffeec5"/>
+    <component id="n19_n65i" name="n19" src="n65ih" fileName="Button_Close.xml" xy="1072,7">
+      <Button/>
+    </component>
+  </displayList>
+</component>

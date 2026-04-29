@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<component size="480,47">
+  <displayList>
+    <image id="n1_n65i" name="n1" xy="0,18" src="n65id" fileName="组 9.png"/>
+    <image id="n2_n65i" name="n2" xy="246,0" src="n65ie" fileName="图层 147 副本.png"/>
+  </displayList>
+</component>

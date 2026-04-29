@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<component size="289,75" extention="Button">
+  <controller name="button" pages="0,up,1,down,2,over,3,selectedOver"/>
+  <displayList>
+    <image id="n1_n65i" name="n1" xy="0,0" src="n65i5" fileName="圆角矩形 _up_1.png">
+      <gearDisplay controller="button" pages="0,1,2,3"/>
+    </image>
+    <text id="n2_n65i" name="title" xy="0,17" size="289,37" align="center" vAlign="middle" autoSize="none" font="AdobeHeitiStd-Regular" fontSize="30" color="#ffffff"/>
+  </displayList>
+  <Button/>
+</component>

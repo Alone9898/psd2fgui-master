@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<packageDescription id="1t4k1u2u">
+  <resources>
+    <image id="n65i0" name="BG-1.png" path="/img/"/>
+    <image id="n65i1" name="四个文字排版 _icon.png" path="/img/"/>
+    <image id="n65i2" name="图层 147.png" path="/img/"/>
+    <image id="n65i3" name="圆角矩形 _up.png" path="/img/"/>
+    <component id="n65i4" name="Button_Big.xml" path="/"/>
+    <image id="n65i5" name="圆角矩形 _up_1.png" path="/img/"/>
+    <component id="n65i6" name="Button_Big_1.xml" path="/"/>
+    <image id="n65i7" name="矩形 14 副本 _down.png" path="/img/"/>
+    <image id="n65i8" name="矩形 14 _up.png" path="/img/"/>
+    <component id="n65i9" name="RadioButton_Small.xml" path="/"/>
+    <image id="n65ia" name="椭圆 1 副本 37.png" path="/img/"/>
+    <image id="n65ib" name="图层 143 副本 _down.png" path="/img/"/>
+    <component id="n65ic" name="CheckButton.xml" path="/"/>
+    <image id="n65id" name="组 9.png" path="/img/"/>
+    <image id="n65ie" name="图层 147 副本.png" path="/img/"/>
+    <component id="n65if" name="Com_Slider 拷贝.xml" path="/"/>
+    <image id="n65ig" name="x Copy.png" path="/img/"/>
+    <component id="n65ih" name="Button_Close.xml" path="/"/>
+    <component id="n65ii" name="test.xml" path="/"/>
+  </resources>
+</packageDescription>
